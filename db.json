@@ -1,9 +1,10 @@
 {
-  "courses" : [
+  "courses": [
     {
       "id": 1,
       "title": "Complete Web Development Bootcamp",
       "instructor": "John Doe",
+      "instructorImage": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face&q=80",
       "duration": "20 hours",
       "rating": 4.9,
       "level": "Beginner",
@@ -28,6 +29,7 @@
       "id": 2,
       "title": "UI/UX Design Masterclass",
       "instructor": "Sarah Collins",
+      "instructorImage": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop&crop=face&q=80",
       "duration": "15 hours",
       "rating": 4.8,
       "level": "Beginner",
@@ -52,6 +54,7 @@
       "id": 3,
       "title": "Digital Marketing & SEO Strategy",
       "instructor": "Michael Turner",
+      "instructorImage": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=150&h=150&fit=crop&crop=face&q=80",
       "duration": "12 hours",
       "rating": 4.7,
       "level": "Intermediate",
@@ -76,6 +79,7 @@
       "id": 4,
       "title": "Python for Data Science & Machine Learning",
       "instructor": "Dr. Aisha Rahman",
+      "instructorImage": "https://images.unsplash.com/photo-1573496799652-408c2ac9fe98?w=150&h=150&fit=crop&crop=face&q=80",
       "duration": "25 hours",
       "rating": 4.9,
       "level": "Intermediate",
@@ -100,6 +104,7 @@
       "id": 5,
       "title": "React & Next.js — Build Production Apps",
       "instructor": "Chris Evans",
+      "instructorImage": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face&q=80",
       "duration": "18 hours",
       "rating": 4.8,
       "level": "Intermediate",
@@ -124,6 +129,7 @@
       "id": 6,
       "title": "Graphic Design with Adobe Illustrator",
       "instructor": "Priya Kapoor",
+      "instructorImage": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&h=150&fit=crop&crop=face&q=80",
       "duration": "10 hours",
       "rating": 4.6,
       "level": "Beginner",
@@ -148,6 +154,7 @@
       "id": 7,
       "title": "Cybersecurity Fundamentals",
       "instructor": "James Walker",
+      "instructorImage": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&h=150&fit=crop&crop=face&q=80",
       "duration": "16 hours",
       "rating": 4.7,
       "level": "Beginner",
@@ -172,6 +179,7 @@
       "id": 8,
       "title": "Freelancing & Personal Branding for Developers",
       "instructor": "Lena Fischer",
+      "instructorImage": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face&q=80",
       "duration": "8 hours",
       "rating": 4.5,
       "level": "Beginner",
@@ -193,5 +201,4 @@
       ]
     }
   ]
-
-} 
+}
