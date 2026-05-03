@@ -159,7 +159,7 @@
       "rating": 4.7,
       "level": "Beginner",
       "category": "IT & Security",
-      "trending": false,
+      "trending": true,
       "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&q=80",
       "description": "Understand how hackers think and how to defend against them. Covers network security, ethical hacking basics, cryptography, phishing, and preparing for the CompTIA Security+ exam.",
       "curriculum": [
